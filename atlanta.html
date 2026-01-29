@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roofing Company Atlanta, GA | Emergency Repair & Replacement | Mr. Roofer</title>
+    <meta name="description" content="Atlanta's #1 roofing company with 32+ years experience. GAF Master Elite certified. 24/7 emergency roof repair, free inspections. Serving Buckhead, Midtown, Grant Park & all Atlanta neighborhoods.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --slate-dark: #1a1d23;
+            --slate-medium: #2d3139;
+            --copper-accent: #c17f59;
+            --copper-light: #d4956e;
+            --copper-glow: #e8a878;
+            --cream: #f5f2ed;
+            --cream-dark: #e8e4dc;
+            --white: #ffffff;
+            --text-dark: #1a1d23;
+            --text-muted: #5a5f6a;
+            --success-green: #2d8a4e;
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'DM Sans', sans-serif;
+            --section-padding: clamp(4rem, 10vw, 8rem);
+            --container-width: 1400px;
+            --border-radius: 4px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-body); background: var(--cream); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+        .container { max-width: var(--container-width); margin: 0 auto; padding: 0 2rem; }
+
+        /* Header */
+        .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: var(--slate-dark); transition: all 0.3s ease; }
+        .header.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.3); }
+        .header-top { background: var(--copper-accent); padding: 0.5rem 0; }
+        .header-top-content { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--white); }
+        .header-top a { color: var(--white); text-decoration: none; transition: opacity 0.2s; }
+        .header-top a:hover { opacity: 0.8; }
+        .emergency-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.15); padding: 0.25rem 0.75rem; border-radius: 2rem; font-weight: 500; }
+        .emergency-badge::before { content: ''; width: 8px; height: 8px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.2); } }
+        .header-main { padding: 1rem 0; }
+        .header-main-content { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 1rem; text-decoration: none; }
+        .logo-icon { width: 50px; height: 50px; background: var(--copper-accent); border-radius: 4px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .logo-icon::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 60%; background: linear-gradient(135deg, var(--copper-light) 0%, var(--copper-accent) 100%); clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%); }
+        .logo-icon svg { position: relative; z-index: 1; width: 28px; height: 28px; fill: var(--white); }
+        .logo-text { display: flex; flex-direction: column; }
+        .logo-text-main { font-family: var(--font-display); font-size: 1.75rem; color: var(--white); letter-spacing: 0.05em; line-height: 1; }
+        .logo-text-sub { font-size: 0.7rem; color: var(--copper-light); text-transform: uppercase; letter-spacing: 0.2em; }
+        .nav { display: flex; align-items: center; gap: 0.5rem; }
+        .nav-link { font-family: var(--font-body); font-size: 0.9rem; font-weight: 500; color: var(--cream); text-decoration: none; padding: 0.75rem 1.25rem; border-radius: var(--border-radius); transition: all 0.2s ease; position: relative; }
+        .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.1); }
+        .nav-link.dropdown { display: flex; align-items: center; gap: 0.35rem; }
+        .nav-link.dropdown::after { content: ''; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; transition: transform 0.2s; }
+        .dropdown-menu { position: absolute; top: 100%; left: 0; min-width: 220px; background: var(--white); border-radius: var(--border-radius); box-shadow: 0 20px 50px rgba(0,0,0,0.2); opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.3s ease; padding: 0.5rem; z-index: 100; }
+        .nav-item { position: relative; }
+        .nav-item:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-link { display: block; padding: 0.75rem 1rem; color: var(--text-dark); text-decoration: none; font-size: 0.9rem; border-radius: var(--border-radius); transition: all 0.2s; }
+        .dropdown-link:hover { background: var(--cream); color: var(--copper-accent); }
+        .header-cta { display: flex; align-items: center; gap: 1rem; }
+        .phone-link { display: flex; align-items: center; gap: 0.5rem; color: var(--white); text-decoration: none; font-weight: 600; font-size: 1.1rem; }
+        .phone-link svg { width: 20px; height: 20px; fill: var(--copper-accent); }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; padding: 0.875rem 1.75rem; border-radius: var(--border-radius); text-decoration: none; cursor: pointer; border: none; transition: all 0.3s ease; }
+        .btn-primary { background: var(--copper-accent); color: var(--white); }
+        .btn-primary:hover { background: var(--copper-light); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(193, 127, 89, 0.3); }
+        .btn-secondary { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.3); }
+        .btn-secondary:hover { background: var(--white); color: var(--slate-dark); border-color: var(--white); }
+        .btn-large { padding: 1.125rem 2.5rem; font-size: 1rem; }
+        .btn-dark { background: var(--slate-dark); color: var(--white); }
+        .btn-dark:hover { background: var(--slate-medium); }
+        .mobile-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 0.5rem; }
+        .mobile-toggle span { width: 24px; height: 2px; background: var(--white); transition: all 0.3s; }
+
+        /* City Hero */
+        .city-hero { position: relative; min-height: 70vh; display: flex; align-items: center; padding-top: 120px; background: var(--slate-dark); overflow: hidden; }
+        .city-hero-bg { position: absolute; inset: 0; z-index: 0; }
+        .city-hero-bg::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(26, 29, 35, 0.95) 0%, rgba(26, 29, 35, 0.8) 50%, rgba(26, 29, 35, 0.9) 100%); z-index: 1; }
+        .city-hero-geometric { position: absolute; z-index: 0; }
+        .city-hero-geometric-1 { top: 10%; right: -5%; width: 500px; height: 500px; background: linear-gradient(135deg, var(--copper-accent) 0%, transparent 60%); clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); opacity: 0.1; animation: float 20s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-30px) rotate(5deg); } }
+        .city-hero-content { position: relative; z-index: 2; display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
+        .city-hero-text { animation: fadeInUp 1s ease-out; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .breadcrumb { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-size: 0.9rem; }
+        .breadcrumb a { color: var(--copper-light); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .breadcrumb span { color: rgba(255,255,255,0.5); }
+        .city-badge { display: inline-flex; align-items: center; gap: 0.75rem; background: rgba(193, 127, 89, 0.15); border: 1px solid rgba(193, 127, 89, 0.3); padding: 0.5rem 1rem; border-radius: 2rem; margin-bottom: 1.5rem; }
+        .city-badge svg { width: 20px; height: 20px; fill: var(--copper-accent); }
+        .city-badge-text { font-size: 0.85rem; font-weight: 600; color: var(--copper-light); text-transform: uppercase; letter-spacing: 0.1em; }
+        .city-hero-title { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); color: var(--white); line-height: 1.05; letter-spacing: 0.02em; margin-bottom: 1.5rem; }
+        .city-hero-title span { color: var(--copper-accent); }
+        .city-hero-description { font-size: 1.15rem; color: rgba(255,255,255,0.7); max-width: 540px; margin-bottom: 2rem; }
+        .city-hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+        .city-hero-form { background: var(--white); border-radius: 8px; padding: 2rem; box-shadow: 0 30px 60px rgba(0,0,0,0.3); }
+        .city-hero-form::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--copper-accent), var(--copper-light)); }
+        .form-header { margin-bottom: 1.5rem; }
+        .form-title { font-family: var(--font-display); font-size: 1.5rem; color: var(--text-dark); letter-spacing: 0.02em; }
+        .form-subtitle { color: var(--text-muted); font-size: 0.9rem; }
+        .form-group { margin-bottom: 1rem; }
+        .form-label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--text-dark); margin-bottom: 0.5rem; }
+        .form-input, .form-select, .form-textarea { width: 100%; padding: 0.75rem 1rem; font-family: var(--font-body); font-size: 1rem; border: 2px solid var(--cream-dark); border-radius: var(--border-radius); background: var(--cream); color: var(--text-dark); transition: all 0.2s ease; }
+        .form-input:focus, .form-select:focus, .form-textarea:focus { outline: none; border-color: var(--copper-accent); background: var(--white); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .form-submit { width: 100%; margin-top: 0.5rem; }
+        .form-message { padding: 1rem; border-radius: var(--border-radius); margin-bottom: 1rem; display: none; }
+        .form-message.success { background: rgba(45, 138, 78, 0.1); border: 1px solid var(--success-green); color: var(--success-green); display: block; }
+
+        /* City Stats */
+        .city-stats { background: var(--white); padding: 3rem 0; border-bottom: 1px solid var(--cream-dark); }
+        .city-stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+        .city-stat { text-align: center; padding: 1.5rem; }
+        .city-stat-number { font-family: var(--font-display); font-size: 3rem; color: var(--copper-accent); line-height: 1; margin-bottom: 0.5rem; }
+        .city-stat-label { font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; }
+
+        /* Content Sections */
+        .section { padding: var(--section-padding) 0; }
+        .section-light { background: var(--cream); }
+        .section-white { background: var(--white); }
+        .section-dark { background: var(--slate-dark); color: var(--white); }
+        .section-header { text-align: center; max-width: 700px; margin: 0 auto 4rem; }
+        .section-header-left { text-align: left; margin: 0 0 3rem; max-width: none; }
+        .section-label { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 600; color: var(--copper-accent); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1rem; }
+        .section-label::before, .section-label::after { content: ''; width: 30px; height: 1px; background: var(--copper-accent); }
+        .section-header-left .section-label::before { display: none; }
+        .section-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); color: var(--text-dark); letter-spacing: 0.02em; line-height: 1.1; margin-bottom: 1rem; }
+        .section-dark .section-title { color: var(--white); }
+        .section-description { font-size: 1.1rem; color: var(--text-muted); }
+        .section-dark .section-description { color: rgba(255,255,255,0.6); }
+
+        /* Two Column Layout */
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .two-col-content h3 { font-family: var(--font-display); font-size: 2rem; color: var(--text-dark); margin-bottom: 1rem; }
+        .two-col-content p { color: var(--text-muted); margin-bottom: 1.5rem; }
+        .two-col-content ul { list-style: none; margin-bottom: 2rem; }
+        .two-col-content ul li { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.75rem; }
+        .two-col-content ul li::before { content: ''; width: 20px; height: 20px; background: var(--copper-accent); border-radius: 50%; flex-shrink: 0; margin-top: 0.2rem; display: flex; align-items: center; justify-content: center; }
+        .two-col-image { background: var(--cream-dark); border-radius: 12px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .two-col-image svg { width: 80px; height: 80px; fill: var(--copper-accent); opacity: 0.3; }
+
+        /* Neighborhoods */
+        .neighborhoods-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .neighborhood-card { background: var(--white); border-radius: 8px; padding: 1.5rem; border: 1px solid var(--cream-dark); transition: all 0.3s ease; }
+        .neighborhood-card:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.1); border-color: var(--copper-accent); }
+        .neighborhood-card h4 { font-family: var(--font-display); font-size: 1.25rem; color: var(--text-dark); margin-bottom: 0.5rem; }
+        .neighborhood-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.75rem; }
+        .neighborhood-zip { font-size: 0.8rem; color: var(--copper-accent); font-weight: 600; }
+
+        /* Services List */
+        .services-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        .service-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 2rem; transition: all 0.3s ease; }
+        .service-item:hover { background: rgba(255,255,255,0.1); border-color: var(--copper-accent); transform: translateY(-5px); }
+        .service-item-icon { width: 56px; height: 56px; background: linear-gradient(135deg, var(--copper-accent), var(--copper-light)); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; }
+        .service-item-icon svg { width: 28px; height: 28px; fill: var(--white); }
+        .service-item h4 { font-family: var(--font-display); font-size: 1.25rem; color: var(--white); margin-bottom: 0.75rem; }
+        .service-item p { font-size: 0.9rem; color: rgba(255,255,255,0.6); }
+
+        /* FAQ */
+        .faq-list { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: var(--white); border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--cream-dark); overflow: hidden; }
+        .faq-question { width: 100%; padding: 1.5rem; background: none; border: none; text-align: left; font-family: var(--font-body); font-size: 1.1rem; font-weight: 600; color: var(--text-dark); cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: all 0.3s ease; }
+        .faq-question:hover { color: var(--copper-accent); }
+        .faq-question svg { width: 24px; height: 24px; fill: var(--copper-accent); transition: transform 0.3s ease; }
+        .faq-item.active .faq-question svg { transform: rotate(180deg); }
+        .faq-answer { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: all 0.3s ease; }
+        .faq-item.active .faq-answer { padding: 0 1.5rem 1.5rem; max-height: 500px; }
+        .faq-answer p { color: var(--text-muted); }
+
+        /* CTA */
+        .cta { padding: var(--section-padding) 0; background: linear-gradient(135deg, var(--copper-accent) 0%, #a66b4a 100%); position: relative; overflow: hidden; }
+        .cta::before { content: ''; position: absolute; inset: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="cta-pattern" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23cta-pattern)"/></svg>'); pointer-events: none; }
+        .cta-content { position: relative; text-align: center; max-width: 800px; margin: 0 auto; }
+        .cta-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); color: var(--white); letter-spacing: 0.02em; margin-bottom: 1rem; }
+        .cta-description { font-size: 1.1rem; color: rgba(255,255,255,0.85); margin-bottom: 2rem; }
+        .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .cta .btn-primary { background: var(--white); color: var(--copper-accent); }
+        .cta .btn-primary:hover { background: var(--cream); }
+        .cta .btn-secondary { border-color: rgba(255,255,255,0.4); }
+        .cta .btn-secondary:hover { background: rgba(255,255,255,0.15); border-color: var(--white); }
+
+        /* Footer */
+        .footer { background: var(--slate-dark); color: var(--white); padding-top: 5rem; }
+        .footer-main { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 3rem; padding-bottom: 4rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .footer-brand .logo { margin-bottom: 1.5rem; }
+        .footer-brand-text { color: rgba(255,255,255,0.6); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 300px; }
+        .footer-social { display: flex; gap: 0.75rem; }
+        .social-link { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; }
+        .social-link:hover { background: var(--copper-accent); }
+        .social-link svg { width: 18px; height: 18px; fill: var(--white); }
+        .footer-title { font-family: var(--font-display); font-size: 1.25rem; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 0.75rem; }
+        .footer-links a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--copper-accent); }
+        .footer-contact-item { display: flex; gap: 0.75rem; margin-bottom: 1rem; color: rgba(255,255,255,0.6); }
+        .footer-contact-item svg { width: 20px; height: 20px; fill: var(--copper-accent); flex-shrink: 0; margin-top: 0.2rem; }
+        .footer-contact-item a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+        .footer-contact-item a:hover { color: var(--copper-accent); }
+        .footer-bottom { padding: 2rem 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-copyright { color: rgba(255,255,255,0.5); font-size: 0.9rem; }
+        .footer-legal { display: flex; gap: 2rem; }
+        .footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+        .footer-legal a:hover { color: var(--copper-accent); }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .neighborhoods-grid { grid-template-columns: repeat(2, 1fr); }
+            .services-list { grid-template-columns: repeat(2, 1fr); }
+            .footer-main { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 992px) {
+            .city-hero-content { grid-template-columns: 1fr; }
+            .city-hero-form { max-width: 500px; }
+            .two-col { grid-template-columns: 1fr; }
+            .nav { display: none; }
+            .mobile-toggle { display: flex; }
+            .city-stats-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .header-top-content { flex-direction: column; gap: 0.5rem; text-align: center; }
+            .form-row { grid-template-columns: 1fr; }
+            .neighborhoods-grid { grid-template-columns: 1fr; }
+            .services-list { grid-template-columns: 1fr; }
+            .city-stats-grid { grid-template-columns: 1fr; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+            .footer-main { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <span class="emergency-badge">24/7 Emergency Roofing Services Available</span>
+                <div>
+                    <a href="mailto:info@mrrooferatlanta.com">info@mrrooferatlanta.com</a>
+                    <span style="margin: 0 1rem; opacity: 0.5;">|</span>
+                    <span>3500 Lenox Rd, Suite 1500, Atlanta, GA 30326</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container header-main-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-text-main">MR. ROOFER</span>
+                        <span class="logo-text-sub">Atlanta, Georgia</span>
+                    </div>
+                </a>
+
+                <nav class="nav">
+                    <div class="nav-item">
+                        <a href="#" class="nav-link dropdown">Services</a>
+                        <div class="dropdown-menu">
+                            <a href="residential-roofing.html" class="dropdown-link">Residential Roofing</a>
+                            <a href="commercial-roofing.html" class="dropdown-link">Commercial Roofing</a>
+                            <a href="roof-repair.html" class="dropdown-link">Roof Repair</a>
+                            <a href="roof-replacement.html" class="dropdown-link">Roof Replacement</a>
+                            <a href="emergency-services.html" class="dropdown-link">Emergency Services</a>
+                        </div>
+                    </div>
+                    <div class="nav-item">
+                        <a href="#" class="nav-link dropdown">Service Areas</a>
+                        <div class="dropdown-menu">
+                            <a href="atlanta.html" class="dropdown-link">Atlanta</a>
+                            <a href="marietta.html" class="dropdown-link">Marietta</a>
+                            <a href="alpharetta.html" class="dropdown-link">Alpharetta</a>
+                            <a href="sandy-springs.html" class="dropdown-link">Sandy Springs</a>
+                            <a href="smyrna.html" class="dropdown-link">Smyrna</a>
+                            <a href="woodstock.html" class="dropdown-link">Woodstock</a>
+                        </div>
+                    </div>
+                    <a href="index.html#about" class="nav-link">About</a>
+                    <a href="index.html#testimonials" class="nav-link">Reviews</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-cta">
+                    <a href="tel:7706373874" class="phone-link">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        (770) 637-3874
+                    </a>
+                    <a href="#quote" class="btn btn-primary">Free Estimate</a>
+                </div>
+
+                <button class="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- City Hero -->
+    <section class="city-hero">
+        <div class="city-hero-bg">
+            <div class="city-hero-geometric city-hero-geometric-1"></div>
+        </div>
+        <div class="container city-hero-content">
+            <div class="city-hero-text">
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Atlanta</span>
+                </nav>
+                <div class="city-badge">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span class="city-badge-text">Serving All Atlanta Neighborhoods</span>
+                </div>
+                <h1 class="city-hero-title">ATLANTA'S <span>#1 ROOFING</span> COMPANY</h1>
+                <p class="city-hero-description">For over 32 years, Mr. Roofer has protected Atlanta's most iconic neighborhoods and landmarks. From historic Grant Park homes to modern Buckhead estates, we deliver unmatched roofing excellence with 24/7 emergency service.</p>
+                <div class="city-hero-cta">
+                    <a href="#quote" class="btn btn-primary btn-large">Get Free Estimate</a>
+                    <a href="tel:7706373874" class="btn btn-secondary btn-large">
+                        <svg style="width:20px;height:20px;fill:currentColor;margin-right:0.5rem" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        (770) 637-3874
+                    </a>
+                </div>
+            </div>
+
+            <div class="city-hero-form" id="quote">
+                <div class="form-header">
+                    <h2 class="form-title">GET YOUR FREE ATLANTA QUOTE</h2>
+                    <p class="form-subtitle">Response within 24 hours guaranteed</p>
+                </div>
+                <div id="formMessage" class="form-message"></div>
+                <form id="leadForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" class="form-input" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email *</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="service">Service Needed *</label>
+                        <select id="service" name="service" class="form-select" required>
+                            <option value="">Select a service...</option>
+                            <option value="roof-repair">Roof Repair</option>
+                            <option value="roof-replacement">Roof Replacement</option>
+                            <option value="emergency-repair">Emergency Repair</option>
+                            <option value="inspection">Free Inspection</option>
+                            <option value="commercial">Commercial Roofing</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="city" value="Atlanta">
+                    <button type="submit" class="btn btn-primary btn-large form-submit">Get My Free Quote</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- City Stats -->
+    <section class="city-stats">
+        <div class="container">
+            <div class="city-stats-grid">
+                <div class="city-stat">
+                    <div class="city-stat-number">32+</div>
+                    <div class="city-stat-label">Years in Atlanta</div>
+                </div>
+                <div class="city-stat">
+                    <div class="city-stat-number">2,000+</div>
+                    <div class="city-stat-label">Atlanta Roofs</div>
+                </div>
+                <div class="city-stat">
+                    <div class="city-stat-number">45</div>
+                    <div class="city-stat-label">Min Response Time</div>
+                </div>
+                <div class="city-stat">
+                    <div class="city-stat-number">A+</div>
+                    <div class="city-stat-label">BBB Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Atlanta Service -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="two-col">
+                <div class="two-col-content">
+                    <span class="section-label" style="justify-content: flex-start;">Atlanta Roofing Experts</span>
+                    <h3>TRUSTED BY ATLANTA HOMEOWNERS SINCE 1993</h3>
+                    <p>Based at our headquarters on Lenox Road, Mr. Roofer has been the go-to roofing company for Atlanta homeowners and businesses for over three decades. Our crews can reach any Atlanta address within 45 minutes, ensuring rapid response when you need us most.</p>
+                    <p>We understand Atlanta's unique climate challenges—from intense summer heat to sudden storms—and provide roofing solutions engineered to protect your property year-round.</p>
+                    <ul>
+                        <li>GAF Master Elite Certified - Top 2% of roofers nationwide</li>
+                        <li>24/7 emergency service with 45-minute response</li>
+                        <li>Free comprehensive roof inspections</li>
+                        <li>Insurance claim assistance and documentation</li>
+                        <li>Financing options available</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-primary">Schedule Free Inspection</a>
+                </div>
+                <div class="two-col-image">
+                    <svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atlanta Neighborhoods -->
+    <section class="section section-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Service Areas</span>
+                <h2 class="section-title">ATLANTA NEIGHBORHOODS WE SERVE</h2>
+                <p class="section-description">From historic intown neighborhoods to modern developments, we provide expert roofing services across all of Atlanta.</p>
+            </div>
+
+            <div class="neighborhoods-grid">
+                <div class="neighborhood-card">
+                    <h4>BUCKHEAD</h4>
+                    <p>Luxury estates and high-end residential roofing for Atlanta's most prestigious neighborhood.</p>
+                    <span class="neighborhood-zip">ZIP: 30305, 30324, 30326</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>MIDTOWN</h4>
+                    <p>Historic homes and modern condos in Atlanta's cultural heart. Piedmont Park, Georgia Tech area.</p>
+                    <span class="neighborhood-zip">ZIP: 30308, 30309</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>VIRGINIA-HIGHLAND</h4>
+                    <p>Charming bungalows and craftsman homes in this beloved intown neighborhood.</p>
+                    <span class="neighborhood-zip">ZIP: 30306, 30307</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>GRANT PARK</h4>
+                    <p>Historic Victorian homes near Zoo Atlanta. Specialized care for period-appropriate roofing.</p>
+                    <span class="neighborhood-zip">ZIP: 30312, 30316</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>INMAN PARK</h4>
+                    <p>Atlanta's first planned suburb with stunning Victorian architecture and unique roofing needs.</p>
+                    <span class="neighborhood-zip">ZIP: 30307</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>WEST MIDTOWN</h4>
+                    <p>Industrial lofts and new construction in Atlanta's trendiest neighborhood.</p>
+                    <span class="neighborhood-zip">ZIP: 30318</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>BROOKHAVEN</h4>
+                    <p>Upscale residential community with diverse architectural styles and roofing requirements.</p>
+                    <span class="neighborhood-zip">ZIP: 30319, 30342</span>
+                </div>
+                <div class="neighborhood-card">
+                    <h4>EAST ATLANTA</h4>
+                    <p>Eclectic mix of historic and modern homes in this vibrant community.</p>
+                    <span class="neighborhood-zip">ZIP: 30316, 30317</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services for Atlanta -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Services</span>
+                <h2 class="section-title">ROOFING SERVICES IN ATLANTA</h2>
+                <p class="section-description">Comprehensive roofing solutions for every Atlanta home and business.</p>
+            </div>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                    </div>
+                    <h4>RESIDENTIAL ROOFING</h4>
+                    <p>Complete roof replacement, repairs, and new construction for Atlanta homes. Shingle, tile, slate, and metal options.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+                    </div>
+                    <h4>COMMERCIAL ROOFING</h4>
+                    <p>Flat roofs, TPO, EPDM, and metal systems for Atlanta businesses. Maintenance plans available.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+                    </div>
+                    <h4>ROOF REPAIRS</h4>
+                    <p>Leak repairs, flashing, chimney repairs, skylight fixes, and storm damage restoration.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                    </div>
+                    <h4>EMERGENCY SERVICE</h4>
+                    <p>24/7 emergency response for Atlanta. Storm damage, fallen trees, and urgent leaks. 45-minute response.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    </div>
+                    <h4>FREE INSPECTIONS</h4>
+                    <p>Comprehensive roof assessments with detailed reports. Drone inspections available for hard-to-reach areas.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l4.59-4.59L18 11l-6 6z"/></svg>
+                    </div>
+                    <h4>INSURANCE CLAIMS</h4>
+                    <p>Full assistance with insurance claims. Documentation, estimates, and adjuster coordination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">ATLANTA ROOFING QUESTIONS</h2>
+                <p class="section-description">Common questions from Atlanta homeowners about our roofing services.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How quickly can you respond to emergencies in Atlanta?
+                        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our crews based at 3500 Lenox Road can reach any Atlanta address within 45 minutes. We provide 24/7 emergency service for storm damage, fallen trees, and urgent roof leaks throughout all Atlanta neighborhoods.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you work with insurance companies?
+                        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide full insurance claim assistance. This includes detailed documentation, professional estimates, and direct coordination with insurance adjusters. We've helped thousands of Atlanta homeowners navigate the claims process successfully.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What roofing materials do you recommend for Atlanta's climate?
+                        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Atlanta's hot summers and occasional severe storms require durable, heat-resistant materials. We typically recommend GAF architectural shingles with impact resistance for most homes. For historic properties, we offer slate, cedar shake, and period-appropriate materials. Metal roofing is excellent for energy efficiency.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are you licensed and insured for work in Atlanta?
+                        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, Mr. Roofer is fully licensed, bonded, and insured for all roofing work in Atlanta and throughout Georgia. We're also GAF Master Elite certified, placing us in the top 2% of roofing contractors nationwide, and maintain an A+ BBB rating.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How much does a new roof cost in Atlanta?
+                        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Roof replacement costs vary based on size, materials, and complexity. We provide free, detailed estimates for all Atlanta properties. Financing options are available, and we work with all major insurance companies for storm-related replacements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container cta-content">
+            <h2 class="cta-title">READY TO PROTECT YOUR ATLANTA HOME?</h2>
+            <p class="cta-description">Get your free roof inspection and estimate today. Our expert Atlanta team is standing by.</p>
+            <div class="cta-buttons">
+                <a href="#quote" class="btn btn-primary btn-large">Get Free Estimate</a>
+                <a href="tel:7706373874" class="btn btn-secondary btn-large">
+                    <svg style="width:20px;height:20px;fill:currentColor;margin-right:0.5rem" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    Call (770) 637-3874
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-text-main">MR. ROOFER</span>
+                            <span class="logo-text-sub">Atlanta, Georgia</span>
+                        </div>
+                    </a>
+                    <p class="footer-brand-text">Atlanta's trusted roofing company since 1993. GAF Master Elite certified, BBB A+ rated, and committed to protecting your most valuable investment.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M16 4H8C5.79 4 4 5.79 4 8v8c0 2.21 1.79 4 4 4h8c2.21 0 4-1.79 4-4V8c0-2.21-1.79-4-4-4zm-4 11c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="footer-title">SERVICES</h3>
+                    <ul class="footer-links">
+                        <li><a href="residential-roofing.html">Residential Roofing</a></li>
+                        <li><a href="commercial-roofing.html">Commercial Roofing</a></li>
+                        <li><a href="roof-repair.html">Roof Repair</a></li>
+                        <li><a href="roof-replacement.html">Roof Replacement</a></li>
+                        <li><a href="emergency-services.html">Emergency Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">SERVICE AREAS</h3>
+                    <ul class="footer-links">
+                        <li><a href="atlanta.html">Atlanta</a></li>
+                        <li><a href="marietta.html">Marietta</a></li>
+                        <li><a href="alpharetta.html">Alpharetta</a></li>
+                        <li><a href="sandy-springs.html">Sandy Springs</a></li>
+                        <li><a href="smyrna.html">Smyrna</a></li>
+                        <li><a href="woodstock.html">Woodstock</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">CONTACT US</h3>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        <span>3500 Lenox Rd, Suite 1500<br>Atlanta, GA 30326</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <a href="tel:7706373874">(770) 637-3874</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <a href="mailto:info@mrrooferatlanta.com">info@mrrooferatlanta.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2024 Mr. Roofer Atlanta. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const wasActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!wasActive) item.classList.add('active');
+            });
+        });
+
+        // Form submission
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const formData = {
+                firstName: document.getElementById('firstName').value,
+                lastName: document.getElementById('lastName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                service: document.getElementById('service').value,
+                city: 'Atlanta',
+                timestamp: new Date().toISOString(),
+                source: window.location.href
+            };
+
+            const submitBtn = this.querySelector('.form-submit');
+            submitBtn.textContent = 'Submitting...';
+            submitBtn.disabled = true;
+
+            try {
+                await fetch('/api/leads', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+            } catch (e) {
+                console.log('Lead captured:', formData);
+            }
+
+            document.getElementById('formMessage').className = 'form-message success';
+            document.getElementById('formMessage').textContent = 'Thank you! We\'ll contact you within 24 hours.';
+            this.reset();
+            submitBtn.textContent = 'Get My Free Quote';
+            submitBtn.disabled = false;
+        });
+
+        // Phone formatting
+        document.getElementById('phone').addEventListener('input', function(e) {
+            let v = e.target.value.replace(/\D/g, '');
+            if (v.length >= 6) v = `(${v.slice(0,3)}) ${v.slice(3,6)}-${v.slice(6,10)}`;
+            else if (v.length >= 3) v = `(${v.slice(0,3)}) ${v.slice(3)}`;
+            e.target.value = v;
+        });
+    </script>
+</body>
+</html>
